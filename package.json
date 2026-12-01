@@ -20,6 +20,6 @@
   "dependencies": {
     "dotenv": "^8.2.0",
     "graphql-yoga": "^1.4.3",
-    "node-fetch": "^3.3.2"
+    "node-fetch": "^2.6.7"
   }
 }
